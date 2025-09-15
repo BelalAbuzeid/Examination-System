@@ -1,0 +1,41 @@
+﻿crs_id,crs_name,max_degree,min_degree,crs_description,inst_id,track_id
+1,Excel,100,50,Excel for Power BI,7,1
+2,SQL Basics,100,50,SQL Basics for Power BI,10,1
+3,Power BI Desktop,100,50,Power BI Desktop for Power BI,32,1
+4,DAX,100,50,DAX for Power BI,60,1
+5,Data Visualization,100,50,Data Visualization for Power BI,38,1
+6,Python for DA,100,50,Python for DA for Data Analysis,15,2
+7,Advanced SQL,100,50,Advanced SQL for Data Analysis,48,2
+8,Statistics,100,50,Statistics for Data Analysis,37,2
+9,Tableau,100,50,Tableau for Data Analysis,8,2
+10,Excel PowerQuery,100,50,Excel PowerQuery for Data Analysis,13,2
+11,HTML,100,50,HTML for Front End,27,3
+12,CSS,100,50,CSS for Front End,42,3
+13,JavaScript,100,50,JavaScript for Front End,26,3
+14,React,100,50,React for Front End,49,3
+15,Angular,100,50,Angular for Front End,56,3
+16,Java,100,50,Java for Back End,33,4
+17,Python,100,50,Python for Back End,15,4
+18,Node.js,100,50,Node.js for Back End,41,4
+19,Databases,100,50,Databases for Back End,29,4
+20,Spring Boot,100,50,Spring Boot for Back End,36,4
+21,Networking,100,50,Networking for Cyber Security,3,5
+22,Operating Systems,100,50,Operating Systems for Cyber Security,22,5
+23,Ethical Hacking,100,50,Ethical Hacking for Cyber Security,15,5
+24,Security Fundamentals,100,50,Security Fundamentals for Cyber Security,5,5
+25,Cryptography,100,50,Cryptography for Cyber Security,39,5
+26,Python,100,50,Python for Data Science,40,6
+27,R,100,50,R for Data Science,21,6
+28,Machine Learning,100,50,Machine Learning for Data Science,21,6
+29,Deep Learning,100,50,Deep Learning for Data Science,11,6
+30,Data Wrangling,100,50,Data Wrangling for Data Science,50,6
+31,AWS,100,50,AWS for Cloud,60,7
+32,Azure,100,50,Azure for Cloud,50,7
+33,Google Cloud,100,50,Google Cloud for Cloud,33,7
+34,Docker,100,50,Docker for Cloud,53,7
+35,Kubernetes,100,50,Kubernetes for Cloud,4,7
+36,AI Fundamentals,100,50,AI Fundamentals for AI and Machine Learning,43,8
+37,ML Algorithms,100,50,ML Algorithms for AI and Machine Learning,57,8
+38,Deep Learning,100,50,Deep Learning for AI and Machine Learning,18,8
+39,NLP,100,50,NLP for AI and Machine Learning,14,8
+40,Computer Vision,100,50,Computer Vision for AI and Machine Learning,42,8
